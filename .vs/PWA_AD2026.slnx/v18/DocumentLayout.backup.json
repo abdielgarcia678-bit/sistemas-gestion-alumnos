@@ -1,0 +1,165 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\abdie\\source\\repos\\PWA_AD2026\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CD8E53D2-B177-494B-AE08-1CEEF98E43D7}|PWA_AD2026\\PWA_AD2026.vbproj|c:\\users\\abdie\\source\\repos\\pwa_ad2026\\pwa_ad2026\\carrerastecregistro.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{CD8E53D2-B177-494B-AE08-1CEEF98E43D7}|PWA_AD2026\\PWA_AD2026.vbproj|solutionrelative:pwa_ad2026\\carrerastecregistro.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD8E53D2-B177-494B-AE08-1CEEF98E43D7}|PWA_AD2026\\PWA_AD2026.vbproj|C:\\Users\\abdie\\source\\repos\\PWA_AD2026\\pwa_ad2026\\carrerastec.aspx.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{CD8E53D2-B177-494B-AE08-1CEEF98E43D7}|PWA_AD2026\\PWA_AD2026.vbproj|solutionrelative:pwa_ad2026\\carrerastec.aspx.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD8E53D2-B177-494B-AE08-1CEEF98E43D7}|PWA_AD2026\\PWA_AD2026.vbproj|C:\\Users\\abdie\\source\\repos\\PWA_AD2026\\pwa_ad2026\\carrerastec.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{CD8E53D2-B177-494B-AE08-1CEEF98E43D7}|PWA_AD2026\\PWA_AD2026.vbproj|solutionrelative:pwa_ad2026\\carrerastec.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD8E53D2-B177-494B-AE08-1CEEF98E43D7}|PWA_AD2026\\PWA_AD2026.vbproj|C:\\Users\\abdie\\source\\repos\\PWA_AD2026\\pwa_ad2026\\carrerastecregistro.aspx.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{CD8E53D2-B177-494B-AE08-1CEEF98E43D7}|PWA_AD2026\\PWA_AD2026.vbproj|solutionrelative:pwa_ad2026\\carrerastecregistro.aspx.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD8E53D2-B177-494B-AE08-1CEEF98E43D7}|PWA_AD2026\\PWA_AD2026.vbproj|C:\\Users\\abdie\\source\\repos\\PWA_AD2026\\pwa_ad2026\\alumnos.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{CD8E53D2-B177-494B-AE08-1CEEF98E43D7}|PWA_AD2026\\PWA_AD2026.vbproj|solutionrelative:pwa_ad2026\\alumnos.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD8E53D2-B177-494B-AE08-1CEEF98E43D7}|PWA_AD2026\\PWA_AD2026.vbproj|C:\\Users\\abdie\\source\\repos\\PWA_AD2026\\pwa_ad2026\\alumnos.aspx.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{CD8E53D2-B177-494B-AE08-1CEEF98E43D7}|PWA_AD2026\\PWA_AD2026.vbproj|solutionrelative:pwa_ad2026\\alumnos.aspx.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD8E53D2-B177-494B-AE08-1CEEF98E43D7}|PWA_AD2026\\PWA_AD2026.vbproj|C:\\Users\\abdie\\source\\repos\\PWA_AD2026\\pwa_ad2026\\busquedamaterias.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{CD8E53D2-B177-494B-AE08-1CEEF98E43D7}|PWA_AD2026\\PWA_AD2026.vbproj|solutionrelative:pwa_ad2026\\busquedamaterias.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD8E53D2-B177-494B-AE08-1CEEF98E43D7}|PWA_AD2026\\PWA_AD2026.vbproj|C:\\Users\\abdie\\source\\repos\\PWA_AD2026\\pwa_ad2026\\materias.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{CD8E53D2-B177-494B-AE08-1CEEF98E43D7}|PWA_AD2026\\PWA_AD2026.vbproj|solutionrelative:pwa_ad2026\\materias.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD8E53D2-B177-494B-AE08-1CEEF98E43D7}|PWA_AD2026\\PWA_AD2026.vbproj|C:\\Users\\abdie\\source\\repos\\PWA_AD2026\\pwa_ad2026\\site.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}",
+      "RelativeMoniker": "D:0:0:{CD8E53D2-B177-494B-AE08-1CEEF98E43D7}|PWA_AD2026\\PWA_AD2026.vbproj|solutionrelative:pwa_ad2026\\site.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "carrerastecregistro.aspx",
+              "DocumentMoniker": "C:\\Users\\abdie\\source\\repos\\PWA_AD2026\\PWA_AD2026\\carrerastecregistro.aspx",
+              "RelativeDocumentMoniker": "PWA_AD2026\\carrerastecregistro.aspx",
+              "ToolTip": "C:\\Users\\abdie\\source\\repos\\PWA_AD2026\\PWA_AD2026\\carrerastecregistro.aspx",
+              "RelativeToolTip": "PWA_AD2026\\carrerastecregistro.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-11-26T19:14:47.363Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "carrerastecregistro.aspx.vb",
+              "DocumentMoniker": "C:\\Users\\abdie\\source\\repos\\PWA_AD2026\\PWA_AD2026\\carrerastecregistro.aspx.vb",
+              "RelativeDocumentMoniker": "PWA_AD2026\\carrerastecregistro.aspx.vb",
+              "ToolTip": "C:\\Users\\abdie\\source\\repos\\PWA_AD2026\\PWA_AD2026\\carrerastecregistro.aspx.vb",
+              "RelativeToolTip": "PWA_AD2026\\carrerastecregistro.aspx.vb",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAkwCAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-11-26T19:15:25.272Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "carrerastec.aspx.vb",
+              "DocumentMoniker": "C:\\Users\\abdie\\source\\repos\\PWA_AD2026\\PWA_AD2026\\carrerastec.aspx.vb",
+              "RelativeDocumentMoniker": "PWA_AD2026\\carrerastec.aspx.vb",
+              "ToolTip": "C:\\Users\\abdie\\source\\repos\\PWA_AD2026\\PWA_AD2026\\carrerastec.aspx.vb",
+              "RelativeToolTip": "PWA_AD2026\\carrerastec.aspx.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-11-26T19:14:13.702Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "carrerastec.aspx",
+              "DocumentMoniker": "C:\\Users\\abdie\\source\\repos\\PWA_AD2026\\PWA_AD2026\\carrerastec.aspx",
+              "RelativeDocumentMoniker": "PWA_AD2026\\carrerastec.aspx",
+              "ToolTip": "C:\\Users\\abdie\\source\\repos\\PWA_AD2026\\PWA_AD2026\\carrerastec.aspx",
+              "RelativeToolTip": "PWA_AD2026\\carrerastec.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-11-26T19:13:32.574Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "alumnos.aspx.vb",
+              "DocumentMoniker": "C:\\Users\\abdie\\source\\repos\\PWA_AD2026\\PWA_AD2026\\alumnos.aspx.vb",
+              "RelativeDocumentMoniker": "PWA_AD2026\\alumnos.aspx.vb",
+              "ToolTip": "C:\\Users\\abdie\\source\\repos\\PWA_AD2026\\PWA_AD2026\\alumnos.aspx.vb",
+              "RelativeToolTip": "PWA_AD2026\\alumnos.aspx.vb",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAwBIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-11-26T18:54:06.409Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "alumnos.aspx",
+              "DocumentMoniker": "C:\\Users\\abdie\\source\\repos\\PWA_AD2026\\PWA_AD2026\\alumnos.aspx",
+              "RelativeDocumentMoniker": "PWA_AD2026\\alumnos.aspx",
+              "ToolTip": "C:\\Users\\abdie\\source\\repos\\PWA_AD2026\\PWA_AD2026\\alumnos.aspx",
+              "RelativeToolTip": "PWA_AD2026\\alumnos.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-11-26T18:51:35.286Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "busquedamaterias.aspx",
+              "DocumentMoniker": "C:\\Users\\abdie\\source\\repos\\PWA_AD2026\\PWA_AD2026\\busquedamaterias.aspx",
+              "RelativeDocumentMoniker": "PWA_AD2026\\busquedamaterias.aspx",
+              "ToolTip": "C:\\Users\\abdie\\source\\repos\\PWA_AD2026\\PWA_AD2026\\busquedamaterias.aspx",
+              "RelativeToolTip": "PWA_AD2026\\busquedamaterias.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-11-26T18:44:05.192Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "materias.aspx",
+              "DocumentMoniker": "C:\\Users\\abdie\\source\\repos\\PWA_AD2026\\PWA_AD2026\\materias.aspx",
+              "RelativeDocumentMoniker": "PWA_AD2026\\materias.aspx",
+              "ToolTip": "C:\\Users\\abdie\\source\\repos\\PWA_AD2026\\PWA_AD2026\\materias.aspx",
+              "RelativeToolTip": "PWA_AD2026\\materias.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-11-26T18:32:52.344Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Site.Master",
+              "DocumentMoniker": "C:\\Users\\abdie\\source\\repos\\PWA_AD2026\\PWA_AD2026\\Site.Master",
+              "RelativeDocumentMoniker": "PWA_AD2026\\Site.Master",
+              "ToolTip": "C:\\Users\\abdie\\source\\repos\\PWA_AD2026\\PWA_AD2026\\Site.Master",
+              "RelativeToolTip": "PWA_AD2026\\Site.Master",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-10-08T03:15:37.188Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
